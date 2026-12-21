@@ -1,0 +1,9 @@
+pandas==2.2.3
+numpy
+scikit-learn==1.6.1
+matplotlib
+seaborn
+xgboost==3.4.1
+shap==0.54.1
+ipython
+jupyter

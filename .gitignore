@@ -1,0 +1,7 @@
+# Base original: carregar pela URL no notebook
+creditcard.csv
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
